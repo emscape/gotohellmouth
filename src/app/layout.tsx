@@ -18,7 +18,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: 'HellmouthCon',
-  description: 'The fan convention schedule and venue map for HellmouthCon 2026 — Torrance High School, June 13–14.',
+  description: 'The fan convention schedule and venue map for HellmouthCon 2027 — Torrance High School, June 12–13.',
   icons: { icon: '/favicon.svg' },
 };
 
@@ -41,7 +41,7 @@ export default function RootLayout({
           >
             Emscape Forge
           </Link>{' '}
-          2026
+          2027
         </footer>
       </body>
     </html>

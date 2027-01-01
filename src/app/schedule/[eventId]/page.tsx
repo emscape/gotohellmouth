@@ -46,7 +46,7 @@ export default async function EventDetailPage({
   const needsAdvanceTicket = hasAdvanceTicketRequirement(event);
   const description = event.description.trim();
 
-  const dayLabel = event.day === 'saturday' ? 'Saturday, June 13' : 'Sunday, June 14';
+  const dayLabel = event.day === 'saturday' ? 'Saturday, June 13, 2026' : 'Sunday, June 14, 2026';
 
   return (
     <div className="max-w-2xl mx-auto px-4 py-10">

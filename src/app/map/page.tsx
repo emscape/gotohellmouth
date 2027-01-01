@@ -6,8 +6,8 @@ import HeaderBar from '@/components/site/HeaderBar';
 import CommunityLinks from '@/components/site/CommunityLinks';
 
 export const metadata: Metadata = {
-  title: 'Venue Map — HellmouthCon 2026',
-  description: 'Navigate Torrance High School (Sunnydale High) during HellmouthCon 2026.',
+  title: 'Venue Map — HellmouthCon 2027',
+  description: 'Navigate Torrance High School (Sunnydale High) during HellmouthCon 2027.',
 };
 
 export default function MapPage() {
