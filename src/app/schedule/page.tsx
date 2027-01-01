@@ -7,8 +7,8 @@ import HeaderBar from '@/components/site/HeaderBar';
 import CommunityLinks from '@/components/site/CommunityLinks';
 
 export const metadata: Metadata = {
-  title: 'Schedule — HellmouthCon 2026',
-  description: 'Full programming schedule for HellmouthCon 2026.',
+  title: 'Schedule — HellmouthCon 2027',
+  description: 'The HellmouthCon 2027 schedule is not yet announced. The previous (2026) schedule is shown for reference.',
 };
 
 export default function SchedulePage() {
@@ -24,8 +24,13 @@ export default function SchedulePage() {
           Schedule
         </h1>
         <p className="text-[var(--color-moon-200)] mb-2 text-sm">
-          June 13–14, 2026 · Torrance High School · All times Pacific
+          June 12–13, 2027 · Torrance High School · All times Pacific
         </p>
+        <div className="mb-8 rounded-md border border-[var(--color-hellmouth-700)] bg-[var(--color-hellmouth-950)] px-4 py-3 text-sm text-[var(--color-hellmouth-200)]">
+          <strong>Content note:</strong> The 2027 schedule hasn&apos;t been announced yet. The previous schedule
+          (HellmouthCon 2026, June 13–14) is still published below for reference only. Times, rooms, and guests will
+          change.
+        </div>
         <Suspense fallback={null}>
           <ScheduleView events={publicScheduleEvents} rooms={rooms} />
         </Suspense>

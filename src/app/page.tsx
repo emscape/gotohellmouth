@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import HeaderBar from '@/components/site/HeaderBar';
 import CommunityLinks from '@/components/site/CommunityLinks';
 
-const eventStart = new Date('2026-06-13T10:00:00-07:00');
+const eventStart = new Date('2027-06-12T10:00:00-07:00');
 
 function getTimeLeft() {
   const totalMs = Math.max(0, eventStart.getTime() - Date.now());
@@ -38,12 +38,12 @@ export default function HomePage() {
           FANDOM CHARITIES PRESENTS
         </p>
 
-        <h1 className="mx-auto w-full max-w-xs sm:max-w-md md:max-w-2xl">
+        <h1 className="mx-auto w-full max-w-[300px]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/virtual-program-cover-book-2.jpg"
-            alt="HellmouthCon 2026 virtual program cover"
-            className="h-auto w-full"
+            src="/2027-hellmouth-image.png"
+            alt="HellmouthCon, June 12–13, 2027: illustrated Sunnydale High graduates in maroon caps and gowns"
+            className="h-auto w-full rounded-lg"
           />
         </h1>
 
@@ -65,7 +65,7 @@ export default function HomePage() {
         </p>
 
         <p className="mt-4 text-sm text-[var(--color-moon-100)] sm:text-base">
-          June 13–14, 2026 · Torrance High School · Torrance, CA
+          June 12–13, 2027 · Torrance High School · Torrance, CA
         </p>
 
         <div className="mt-12 grid grid-cols-4 gap-4 sm:gap-8">
@@ -88,7 +88,7 @@ export default function HomePage() {
 
         <div className="mt-14 flex flex-wrap items-center justify-center gap-4">
           <Link
-          href="https://www.eventeny.com/events/ticket/?id=20508"
+          href="https://www.eventeny.com/events/2027-hellmouthcon-on-the-hellmouth-buffy-celebration-at-sunnydale-high-33404/"
           target="_blank"
           rel="noreferrer"
             className="rounded-xl border border-transparent bg-[var(--color-crimson-500)] px-8 py-3 text-base font-semibold text-white shadow-[0_0_24px_rgba(232,48,80,0.25)] transition-transform hover:-translate-y-0.5 hover:bg-[var(--color-crimson-400)]"
